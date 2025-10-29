@@ -1,0 +1,184 @@
+================================================================================
+                    🕷️ WEB SCRAPER QUICK REFERENCE
+================================================================================
+
+🚀 STARTING THE APP
+-------------------
+Option 1: Double-click run.bat
+Option 2: Command line - streamlit run main.py
+Option 3: Python - python -m streamlit run main.py
+
+
+🤖 OLLAMA COMMANDS
+-------------------
+Start Ollama:             ollama serve
+List models:              ollama list
+Pull a model:             ollama pull mistral
+Remove a model:           ollama rm mistral
+Check Ollama status:      curl http://localhost:11434
+
+
+📋 DEPENDENCIES
+---------------
+Install:                  pip install -r requirements.txt
+Update:                   pip install -r requirements.txt --upgrade
+Check installed:          pip list
+
+
+🎯 OLLAMA MODELS (Ranked by Speed)
+-----------------------------------
+1. orca-mini             ⚡ FASTEST (good for simple tasks)
+2. mistral               ⭐ RECOMMENDED (best balance)
+3. neural-chat           💬 (good for complex prompts)
+4. llama2                🦙 (general purpose)
+5. dolphin-mixtral       🐬 SLOWEST but BEST quality
+
+
+📊 TYPICAL WORKFLOW
+-------------------
+1. Start Ollama:         ollama serve (or start_ollama.bat)
+2. Run app:              streamlit run main.py
+3. Browser opens:        http://localhost:8501
+4. Select model:         Mistral (recommended)
+5. Enter URL:            https://example.com
+6. Extract data:         Describe what to extract
+7. Download CSV:         Click download button
+
+
+💾 DATA LOCATIONS
+-----------------
+Datasets:                /web_scr/*.csv
+Config:                  /web_scr/config.py
+Logs:                    Streamlit logs in terminal
+
+
+🔧 CONFIGURATION
+----------------
+Edit:                    config.py
+Key settings:
+  - OLLAMA_HOST          = "http://localhost:11434"
+  - DEFAULT_MODEL        = "mistral"
+  - DEFAULT_TEMPERATURE  = 0.3 (lower = consistent, higher = creative)
+  - MAX_PAGE_TEXT_LENGTH = 3000 characters
+
+
+🐛 TROUBLESHOOTING CHECKLIST
+-----------------------------
+☐ Is Ollama running?              Start with: ollama serve
+☐ Is model downloaded?            Check with: ollama list
+☐ Is Python 3.8+?                 Check with: python --version
+☐ Are dependencies installed?     Check with: pip list
+☐ Is port 8501 available?         Check with: netstat -ano | find "8501"
+☐ Is network working?             Try: ping example.com
+
+
+📝 EXTRACTION PROMPT EXAMPLES
+-----------------------------
+✅ GOOD PROMPTS:
+   - "Extract product names and prices"
+   - "Extract article titles and authors"
+   - "Extract contact names and emails"
+   - "Extract job titles and companies"
+
+❌ BAD PROMPTS:
+   - "Extract data"
+   - "Summarize"
+   - "What's on the page?"
+
+
+🌐 BROWSER FEATURES
+-------------------
+Enter URL:               Type and press Enter
+Load page:               Automatically loads and displays
+Preview content:         Click "📄 Page Preview" expander
+Navigate:                Click links in "🔗 Available Links"
+Track progress:          See "📊 Dataset Info" in sidebar
+
+
+📥 EXPORTING YOUR DATA
+----------------------
+Download CSV:            Click "📥 Download CSV" button
+Save session:            Click "💾 Save Session" button
+Clear dataset:           Click "🗑️ Clear Dataset" button
+File format:             Comma-separated values (.csv)
+Columns:                 timestamp, url, page_title, extraction_prompt, extracted_data
+
+
+💡 PERFORMANCE TIPS
+-------------------
+- Use Mistral for best speed/quality
+- Reduce temperature to 0.1-0.3 for consistency
+- Test with short pages first
+- Monitor Ollama memory in Task Manager
+- Restart Ollama if performance degrades
+
+
+🔒 PRIVACY & SECURITY
+---------------------
+✓ All processing LOCAL (no cloud)
+✓ No API keys needed
+✓ No data leaves your computer
+✓ No subscription required
+✓ Complete data control
+
+
+📚 DOCUMENTATION FILES
+----------------------
+README.md               → Full feature guide
+SETUP_GUIDE.md          → Step-by-step setup
+PROJECT_SUMMARY.md      → Project overview
+config.py               → Configuration options
+QUICK_REFERENCE.txt     → This file
+
+
+🌍 USEFUL LINKS
+---------------
+Streamlit:              https://docs.streamlit.io
+Ollama:                 https://ollama.ai
+BeautifulSoup:          https://www.crummy.com/software/BeautifulSoup
+Pandas:                 https://pandas.pydata.org/docs/
+
+
+⚡ KEYBOARD SHORTCUTS (In Streamlit)
+-------------------------------------
+R              Rerun app
+C              Clear cache
+Ctrl+F         Find
+F11            Fullscreen
+
+
+🎓 FIRST-TIME SETUP (Quick)
+---------------------------
+1. pip install -r requirements.txt
+2. ollama pull mistral
+3. streamlit run main.py
+4. Go to: http://localhost:8501
+5. Try: https://example.com
+6. Extract: "Extract the main heading and paragraphs"
+7. Download: Click download button
+
+
+🆘 QUICK HELP
+--------------
+Problem                    Solution
+─────────────────────────  ──────────────────────────────
+Can't connect Ollama       → Start: ollama serve
+Model not found            → Run: ollama pull mistral
+App won't start            → Check: Python installed?
+Slow extraction            → Switch: Use Mistral model
+No data extracted          → Check: Extraction prompt valid?
+CSV not downloading        → Try: Refresh browser page
+
+
+📞 GETTING HELP
+---------------
+1. Check README.md troubleshooting section
+2. Read SETUP_GUIDE.md for common issues
+3. Verify Ollama is running: ollama list
+4. Check Python version: python --version
+5. Review extraction prompts for clarity
+
+
+================================================================================
+                          HAPPY SCRAPING! 🕷️
+================================================================================
